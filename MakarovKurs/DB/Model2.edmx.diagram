@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c560657cbfdd484482a92904d84d0036" Name="Diagram1">
+        <EntityTypeShape EntityType="TechSupportDBModel.Categories" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="TechSupportDBModel.Comments" Width="1.5" PointX="5.25" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="TechSupportDBModel.Roles" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="TechSupportDBModel.Statuses" Width="1.5" PointX="6" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TechSupportDBModel.Tickets" Width="1.5" PointX="8.25" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="TechSupportDBModel.Users" Width="1.5" PointX="3" PointY="3.375" IsExpanded="true" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Tickets_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Comments_Tickets" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Comments_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Users_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Tickets_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Tickets_Users_Client" ManuallyRouted="false" />
+        <AssociationConnector Association="TechSupportDBModel.FK_Tickets_Users_Executor" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
